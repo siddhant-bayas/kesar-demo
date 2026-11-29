@@ -1,0 +1,74 @@
+.kesar-dropdown {
+  min-width: 0;
+  display: grid;
+  gap: 3px;
+}
+.kesar-dropdown-label {
+  color: #73505f;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.social-shell button.kesar-dropdown-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 11px;
+  text-align: left;
+  background: #fffaf4;
+  color: #612040;
+  border: 1px solid #e4ccc6;
+  border-radius: 11px;
+  font-size: 0.86rem;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+.kesar-dropdown-trigger svg {
+  display: block;
+}
+.social-shell button.kesar-dropdown-trigger[data-popup-open] {
+  border-color: #ad5c7c;
+}
+.kesar-dropdown-positioner {
+  z-index: 60;
+  min-width: max(140px, var(--anchor-width));
+  max-width: calc(100vw - 16px);
+}
+.kesar-dropdown-popup {
+  max-height: min(310px, var(--available-height));
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 4px;
+  background: #fffaf4;
+  color: #541a37;
+  border: 1px solid #e4ccc6;
+  border-radius: 12px;
+  box-shadow: 0 7px 20px #4c1a352e;
+  font:
+    650 0.86rem/1.32 "DM Sans",
+    system-ui,
+    sans-serif;
+}
+.kesar-dropdown-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 11px;
+  padding: 8px 10px;
+  min-height: 42px;
+  border-radius: 7px;
+  cursor: pointer;
+  overflow-wrap: anywhere;
+}
+.kesar-dropdown-item[data-highlighted] {
+  background: #f7e5e9;
+}
+.kesar-dropdown-item[data-selected] {
+  color: #7a143f;
+  font-weight: 800;
+}
+.kesar-dropdown-item svg {
+  flex-shrink: 0;
+}

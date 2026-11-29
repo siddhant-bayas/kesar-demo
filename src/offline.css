@@ -1,0 +1,42 @@
+.offline-screen {
+  min-height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+  padding: 32px;
+  box-sizing: border-box;
+  background: #fff9f2;
+  color: #48152b;
+  font-family: "DM Sans", sans-serif;
+}
+.offline-screen .offline-icon {
+  display: grid;
+  place-items: center;
+  height: 42px;
+  width: 42px;
+  border-radius: 50%;
+  color: #711438;
+  background: #ffe5a3;
+  margin: 8px 0;
+}
+.offline-screen h1 {
+  font:
+    700 2rem/1.1 Georgia,
+    serif;
+  margin: 12px 0;
+}
+.offline-screen p {
+  max-width: 300px;
+  color: #775a62;
+  line-height: 1.5;
+}
+.offline-screen button {
+  background: #641334;
+  color: white;
+  padding: 13px 28px;
+  border: 0;
+  border-radius: 30px;
+  font-weight: 700;
+}

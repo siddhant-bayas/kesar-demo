@@ -1,0 +1,143 @@
+.pass-page {
+  display: grid;
+  gap: 16px;
+}
+.event-pass {
+  background: #fff6df;
+  border: 1px solid #ddc6ad;
+  color: #542035;
+  border-radius: 20px;
+  padding: clamp(18px, 4vw, 32px);
+  overflow-wrap: anywhere;
+}
+.event-pass header,
+.event-pass footer,
+.host-guide header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.event-pass header > span:first-child,
+.event-pass p,
+.reflection-page h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.event-pass h2 {
+  font:
+    700 clamp(28px, 4vw, 40px) / 1.1 Georgia,
+    serif;
+  margin: 14px 0;
+}
+.event-pass footer {
+  border-top: 2px dashed #dcbfa9;
+  padding-top: 16px;
+  margin-top: 22px;
+}
+.event-pass footer div {
+  display: grid;
+  gap: 5px;
+}
+.event-pass footer strong {
+  border-radius: 18px;
+  background: #f6dba1;
+  padding: 7px 12px;
+}
+.pass-actions {
+  display: grid;
+  gap: 6px;
+}
+.social-shell .pass-actions > * {
+  display: grid;
+  grid-template-columns: 22px 1fr 16px;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  text-decoration: none;
+  color: inherit;
+  font: inherit;
+}
+.pass-actions svg {
+  width: 18px;
+}
+.host-guide {
+  margin: 22px 0;
+}
+.host-guide header {
+  background: #fff0db;
+  padding: 14px 18px;
+  border-radius: 16px;
+}
+.host-guide header :is(h2, p) {
+  margin: 4px 0;
+}
+.host-guide ol {
+  padding-left: 24px;
+}
+.host-guide li {
+  padding: 6px;
+}
+.host-guide li::marker {
+  color: #832648;
+  font-weight: 700;
+}
+.host-guide li p {
+  margin: 5px 0;
+}
+.host-recap {
+  border-top: 1px solid var(--edge);
+}
+.reflection-page fieldset {
+  border: 0;
+  margin: 6px 0;
+  padding: 0;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.reflection-page legend {
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+.reflection-page .event-form fieldset label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid var(--edge);
+  padding: 9px;
+  border-radius: 12px;
+  margin: 0;
+}
+.reflection-page fieldset label:has(:checked) {
+  border-color: #802947;
+  background: #fff1e1;
+}
+.reflection-page .event-form input[type="radio"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #752343;
+}
+.host-roster ul {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 0;
+}
+.host-roster li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--edge);
+  overflow-wrap: anywhere;
+}
+.host-roster li span {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
